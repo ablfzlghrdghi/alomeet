@@ -578,7 +578,7 @@ async function handleLogin(e) {
   btn.textContent = "ورود به داشبورد";
 
   if (result.error) {
-    errEl.textContent = "نام کاربری یا رمز عبور اشتباه است.";
+    errEl.textContent = result.error.message;
     errEl.classList.remove("hidden");
     return;
   }
